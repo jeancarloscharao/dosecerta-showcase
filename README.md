@@ -4,7 +4,7 @@ O DoseCerta é um sistema web de **controle de medicamentos**, **sinais vitais**
 
 👉 esquecer doses, perder o histórico, não ter quem acompanhe à distância e depender de anotações soltas no papel ou no WhatsApp.
 
-[![🎥 Assista à demonstração](https://img.youtube.com/vi/HvPiZeZo77o/maxresdefault.jpg)](https://www.youtube.com/watch?v=HvPiZeZo77o)
+[![🎥 Assista à demonstração](./assets/demo-youtube.jpg)](https://www.youtube.com/watch?v=HvPiZeZo77o)
 
 A proposta é simples: **centralizar medicamentos, horários, lembretes, estoque, pressão, glicemia e vínculos de cuidado** em um único painel — com auditoria de quem registrou cada ação e relatórios em PDF.
 
